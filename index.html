@@ -2,15 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; media-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="assets/compliance.css">
+<script src="assets/compliance.js" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>1845 Barndominiums | Custom barndos from Hallsville, Texas</title>
 <meta name="description" content="Custom barndominiums built turnkey in East Texas, DFW and the Carolinas, steel shells across the South, and bolt-together kits shipped to all lower 48 states. Building in Hallsville since 1997.">
 <link rel="icon" href="media/seal.png">
 <meta property="og:image" content="media/serenity-front.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{
   --navy:#16213a; --navy-2:#1e2c4a; --night:#0e1526;
@@ -312,6 +314,7 @@ footer{background:var(--night);color:#aab1c0;padding:80px 0 40px;font-size:.95re
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div id="progress"></div>
 
 <nav class="top" id="nav">
@@ -323,7 +326,7 @@ footer{background:var(--night);color:#aab1c0;padding:80px 0 40px;font-size:.95re
       <a href="#homes">Homes</a>
       <a href="#where">Where</a>
       <a href="#watch">Watch</a>
-      <a href="https://1845shop.com/" target="_blank" rel="noopener">Floor plans</a>
+      <a href="https://1845shop.com/" target="_blank" rel="noopener noreferrer">Floor plans</a>
     </div>
     <a class="nav-phone" href="tel:+19039359436">(903) 935-9436</a>
     <a class="btn btn-rust" href="#start" style="padding:.85em 1.3em">Start building</a>
@@ -356,6 +359,7 @@ footer{background:var(--night);color:#aab1c0;padding:80px 0 40px;font-size:.95re
     <div class="scroll-cue">SCROLL</div>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <div class="ribbon" aria-hidden="true">
   <div class="ribbon-track">
@@ -406,7 +410,7 @@ footer{background:var(--night);color:#aab1c0;padding:80px 0 40px;font-size:.95re
             <p>Open layouts drawn for real land, real budgets and real families. Start from one of ours and move walls until it fits how you live, without paying to start from a blank page.</p>
             <ul><li>Fully customizable</li><li>"Modified" packages if you want changes</li><li>Browse them at 1845shop.com</li></ul>
           </div>
-          <a class="btn btn-line" href="https://1845shop.com/" target="_blank" rel="noopener" style="align-self:start">Shop floor plans <span class="arr">→</span></a>
+          <a class="btn btn-line" href="https://1845shop.com/" target="_blank" rel="noopener noreferrer" style="align-self:start">Shop floor plans <span class="arr">→</span></a>
         </div>
         <div class="way-media"><img data-speed="-0.06" src="media/knoa-interior.jpg" alt="Knoa Ranch great room"><span class="who">Knoa Ranch</span></div>
       </article>
@@ -488,7 +492,7 @@ footer{background:var(--night);color:#aab1c0;padding:80px 0 40px;font-size:.95re
       <div class="home end">
         <h3>Yours next?</h3>
         <p>Start from one of these, or bring the sketch you drew on a napkin. We'll take either.</p>
-        <a class="btn" style="background:#fff;color:var(--rust);align-self:start" href="https://1845shop.com/" target="_blank" rel="noopener">All floor plans <span class="arr">→</span></a>
+        <a class="btn" style="background:#fff;color:var(--rust);align-self:start" href="https://1845shop.com/" target="_blank" rel="noopener noreferrer">All floor plans <span class="arr">→</span></a>
       </div>
     </div>
     <div class="homes-bar"><i id="homesBar"></i></div>
@@ -578,21 +582,21 @@ footer{background:var(--night);color:#aab1c0;padding:80px 0 40px;font-size:.95re
       <p class="rv">We're the crew behind The Barndo Channel on YouTube, so a lot of our work is on camera. Pull up a chair.</p>
     </div>
     <div class="vids">
-      <button class="yt rv" data-id="j2yQpPxtT3M" aria-label="Play: The making of Delanie Walker's barndominium">
+      <button class="yt rv" data-id="j2yQpPxtT3M">
         <img src="https://i.ytimg.com/vi/j2yQpPxtT3M/maxresdefault.jpg" alt="" loading="lazy">
         <span class="play"></span>
-        <span class="cap">Behind the build: Delanie Walker's barndo<small>The former Tennessee Titans tight end talks about building with 1845.</small></span>
+        <span class="sr-only">Play video: </span><span class="cap">Behind the build: Delanie Walker's barndo<small>The former Tennessee Titans tight end talks about building with 1845.</small></span>
       </button>
       <div class="side">
-        <button class="yt rv d1" data-id="Xdw52OswoS0" aria-label="Play: 16,000 sq ft barndominium tour">
+        <button class="yt rv d1" data-id="Xdw52OswoS0">
           <img src="https://i.ytimg.com/vi/Xdw52OswoS0/hqdefault.jpg" alt="" loading="lazy">
           <span class="play" style="width:64px;height:64px;margin:-32px 0 0 -32px"></span>
-          <span class="cap">16,000 sq ft barndo tour<small>Modern luxury meets country living.</small></span>
+          <span class="sr-only">Play video: </span><span class="cap">16,000 sq ft barndo tour<small>Modern luxury meets country living.</small></span>
         </button>
         <div class="channel rv d2">
           <h3>The Barndo Channel</h3>
           <p>Tours, build updates and straight answers about what barndos cost and how they go together.</p>
-          <a class="btn btn-rust" style="align-self:start" href="https://www.youtube.com/@TheBarndoChannel" target="_blank" rel="noopener">Watch on YouTube <span class="arr">→</span></a>
+          <a class="btn btn-rust" style="align-self:start" href="https://www.youtube.com/@TheBarndoChannel" target="_blank" rel="noopener noreferrer">Watch on YouTube <span class="arr">→</span></a>
         </div>
       </div>
     </div>
@@ -634,82 +638,26 @@ footer{background:var(--night);color:#aab1c0;padding:80px 0 40px;font-size:.95re
     <h2 class="split">Let's talk about your barndo.<span class="serif">Land or no land yet.</span></h2>
     <p class="rv">Tell us where you're building and what you have in mind. Whether you're still dreaming or already have a surveyor's stake in the ground, we'll help you figure out the next step.</p>
     <div class="ctas rv">
-      <a class="btn btn-rust" href="https://www.1845barndominiums.com/blank-6" target="_blank" rel="noopener">Start building <span class="arr">→</span></a>
+      <a class="btn btn-rust" href="https://www.1845barndominiums.com/blank-6" target="_blank" rel="noopener noreferrer">Start building <span class="arr">→</span></a>
       <a class="btn btn-line" href="tel:+19039359436">Call (903) 935-9436</a>
     </div>
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="foot">
       <div><img src="media/lockup.png" alt="1845 Barndominiums"><p>Custom barndominiums, steel shells and kits. Building from Hallsville, Texas since 1997.</p></div>
       <div><h4>Visit</h4><p>12882 I-20 North Service Rd W<br>Hallsville, TX 75650</p><p style="margin-top:10px"><a href="tel:+19039359436">(903) 935-9436</a></p></div>
-      <div><h4>Explore</h4><a href="#story">Our story</a><a href="#build">Turnkey, shells &amp; kits</a><a href="#homes">Recent homes</a><a href="https://1845shop.com/" target="_blank" rel="noopener">Floor plans</a><a href="https://www.1845barndominiums.com/category/all-products" target="_blank" rel="noopener">Merch</a></div>
-      <div><h4>Follow</h4><a href="https://www.youtube.com/@TheBarndoChannel" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/1845barndominiums/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/1845barndominiums/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@1845barndominiums" target="_blank" rel="noopener">TikTok</a><a href="https://www.pinterest.com/1845barndo/" target="_blank" rel="noopener">Pinterest</a></div>
+      <div><h4>Explore</h4><a href="#story">Our story</a><a href="#build">Turnkey, shells &amp; kits</a><a href="#homes">Recent homes</a><a href="https://1845shop.com/" target="_blank" rel="noopener noreferrer">Floor plans</a><a href="https://www.1845barndominiums.com/category/all-products" target="_blank" rel="noopener noreferrer">Merch</a></div>
+      <div><h4>Follow</h4><a href="https://www.youtube.com/@TheBarndoChannel" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.instagram.com/1845barndominiums/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/1845barndominiums/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.tiktok.com/@1845barndominiums" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.pinterest.com/1845barndo/" target="_blank" rel="noopener noreferrer">Pinterest</a></div>
     </div>
     <div class="legal"><span>© 2026 1845 Barndominiums. Commercial work by MBM Metal.</span><span>Redesign concept</span></div>
-  </div>
+  <p class="legal-links"><a href="privacy.html">Privacy policy</a> · <a href="accessibility.html">Accessibility</a></p>
+</div>
 </footer>
 
-<script>
-(()=>{
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-// split headings into words
-$$('.split').forEach(el=>{
-  const walk=n=>{[...n.childNodes].forEach(c=>{
-    if(c.nodeType===3&&c.textContent.trim()){const f=document.createDocumentFragment();
-      c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}
-        const w=document.createElement('span');w.className='w';const i=document.createElement('i');i.textContent=t;w.appendChild(i);f.appendChild(w)});
-      n.replaceChild(f,c)}else if(c.nodeType===1)walk(c)})};
-  walk(el);el.querySelectorAll('.w>i').forEach((i,k)=>i.style.transitionDelay=(k*0.05)+'s');
-});
-// reveals
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
-$$('.rv,.split,.clipin').forEach(el=>io.observe(el));
-// counters
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count,p=el.dataset.prefix||'',s=el.dataset.suffix||'';let t0;
-  const step=t=>{t0??=t;const k=Math.min(1,(t-t0)/1400),v=Math.round(end*(1-Math.pow(1-k,3)));el.textContent=p+v+s;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step);cio.unobserve(el)}),{threshold:.6});
-$$('[data-count]').forEach(el=>cio.observe(el));
-// nav
-const nav=$('#nav');$('#burger').onclick=()=>$('#links').classList.toggle('open');
-$$('#links a').forEach(a=>a.addEventListener('click',()=>$('#links').classList.remove('open')));
-// scroll engine
-const hero=$('.hero'),hm=$('#heroMedia'),hc=$('#heroCopy');
-const homes=$('#homes'),track=$('#homesTrack'),bar=$('#homesBar');
-const steps=$('#steps'),fill=$('#stepsFill'),stepEls=$$('.step');
-const par=$$('[data-speed]'),ways=$$('.way');
-const mobile=()=>innerWidth<=980;
-function sizeHomes(){ if(mobile()){homes.style.height='';return} homes.style.height=(track.scrollWidth-innerWidth+innerHeight*1.15)+'px' }
-function frame(){
-  const y=scrollY,vh=innerHeight;
-  $('#progress').style.transform=`scaleX(${y/(document.documentElement.scrollHeight-vh)})`;
-  nav.classList.toggle('solid',y>60);
-  if(reduce)return;
-  // hero: video insets into a framed card, copy lifts away
-  const hp=Math.min(1,Math.max(0,y/(hero.offsetHeight-vh)));
-  const ins=hp*7;hm.style.clipPath=`inset(${ins}% ${ins*1.4}% ${ins}% ${ins*1.4}% round ${hp*14}px)`;
-  hm.style.transform=`scale(${1+hp*.06})`;
-  hc.style.transform=`translateY(${-hp*140}px)`;hc.style.opacity=1-hp*1.3;
-  // parallax
-  par.forEach(el=>{const r=el.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;const c=r.top+r.height/2-vh/2;el.style.transform=`translate3d(0,${c*+el.dataset.speed}px,0)`});
-  // stacked cards: earlier cards shrink as the next slides over
-  if(!mobile())ways.forEach((w,i)=>{const nx=ways[i+1];if(!nx){w.style.transform='';return}const r=nx.getBoundingClientRect();const k=Math.min(1,Math.max(0,1-(r.top-120)/vh));w.style.transform=`scale(${1-k*.05})`;w.style.filter=`brightness(${1-k*.35})`});
-  // homes horizontal
-  if(!mobile()){const r=homes.getBoundingClientRect(),len=homes.offsetHeight-vh,p=Math.min(1,Math.max(0,-r.top/len));const dist=track.scrollWidth-innerWidth+innerWidth*.08;track.style.transform=`translate3d(${-p*dist}px,0,0)`;bar.style.transform=`scaleX(${p})`}
-  else{track.style.transform='';}
-  // process line
-  const sr=steps.getBoundingClientRect(),sp=Math.min(1,Math.max(0,(vh*.6-sr.top)/sr.height));fill.style.transform=`scaleY(${sp})`;
-  stepEls.forEach(s=>{s.classList.toggle('on',s.getBoundingClientRect().top<vh*.6)});
-}
-let ticking=false;addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(()=>{frame();ticking=false})}},{passive:true});
-addEventListener('resize',()=>{sizeHomes();frame()});addEventListener('load',()=>{sizeHomes();frame()});
-if(mobile()){track.style.overflowX='auto';track.style.scrollSnapType='x mandatory';$$('.home').forEach(h=>h.style.scrollSnapAlign='center')}
-sizeHomes();frame();
-// lite youtube
-$$('.yt').forEach(b=>b.addEventListener('click',()=>{if(b.querySelector('iframe'))return;const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.appendChild(f)}));
-})();
-</script>
+<script src="js/index.js"></script>
 </body>
 </html>
